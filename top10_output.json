@@ -1,0 +1,74 @@
+{
+  "top_notifications": [
+    {
+      "ID": "n7",
+      "Type": "Placement",
+      "Message": "On-campus interview",
+      "Timestamp": "2026-06-25 11:15:00",
+      "score": 5.333693285651193
+    },
+    {
+      "ID": "n1",
+      "Type": "Placement",
+      "Message": "Internship posted",
+      "Timestamp": "2026-06-25 10:00:00",
+      "score": 5.019896860905661
+    },
+    {
+      "ID": "n3",
+      "Type": "Result",
+      "Message": "Quiz graded",
+      "Timestamp": "2026-06-25 08:45:00",
+      "score": 3.1655297217169256
+    },
+    {
+      "ID": "n4",
+      "Type": "Placement",
+      "Message": "Job fair tomorrow",
+      "Timestamp": "2026-06-24 12:00:00",
+      "score": 3.159056910854476
+    },
+    {
+      "ID": "b283218f-ea5a-4b7c-93a9-1f2f240d64b0",
+      "Type": "Placement",
+      "Message": "CSX Corporation hiring",
+      "Timestamp": "2026-04-22 17:51:18",
+      "score": 3.0
+    },
+    {
+      "ID": "n6",
+      "Type": "Result",
+      "Message": "Project marks released",
+      "Timestamp": "2026-06-22 11:00:00",
+      "score": 2.0003690197864366
+    },
+    {
+      "ID": "d146095a-0d86-4a34-9e69-3900a14576bc",
+      "Type": "Result",
+      "Message": "mid-sem",
+      "Timestamp": "2026-04-22 17:51:30",
+      "score": 2.0
+    },
+    {
+      "ID": "0005513a-142b-4bbc-8678-eefec65e1ede",
+      "Type": "Result",
+      "Message": "mid-sem",
+      "Timestamp": "2026-04-22 17:50:54",
+      "score": 2.0
+    },
+    {
+      "ID": "n2",
+      "Type": "Event",
+      "Message": "Workshop on AI",
+      "Timestamp": "2026-06-25 09:30:00",
+      "score": 1.6355095870917467
+    },
+    {
+      "ID": "n5",
+      "Type": "Event",
+      "Message": "Guest lecture",
+      "Timestamp": "2026-06-23 15:00:00",
+      "score": 1.004686259177491
+    }
+  ]
+}

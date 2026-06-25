@@ -1,0 +1,76 @@
+{
+  "notifications": [
+    {
+      "ID": "d146095a-0d86-4a34-9e69-3900a14576bc",
+      "Type": "Result",
+      "Message": "mid-sem",
+      "Timestamp": "2026-04-22 17:51:30"
+    },
+    {
+      "ID": "b283218f-ea5a-4b7c-93a9-1f2f240d64b0",
+      "Type": "Placement",
+      "Message": "CSX Corporation hiring",
+      "Timestamp": "2026-04-22 17:51:18"
+    },
+    {
+      "ID": "81589ada-0ad3-4f77-9554-f52fb558e09d",
+      "Type": "Event",
+      "Message": "farewell",
+      "Timestamp": "2026-04-22 17:51:06"
+    },
+    {
+      "ID": "0005513a-142b-4bbc-8678-eefec65e1ede",
+      "Type": "Result",
+      "Message": "mid-sem",
+      "Timestamp": "2026-04-22 17:50:54"
+    },
+    {
+      "ID": "n1",
+      "Type": "Placement",
+      "Message": "Internship posted",
+      "Timestamp": "2026-06-25 10:00:00"
+    },
+    {
+      "ID": "n2",
+      "Type": "Event",
+      "Message": "Workshop on AI",
+      "Timestamp": "2026-06-25 09:30:00"
+    },
+    {
+      "ID": "n3",
+      "Type": "Result",
+      "Message": "Quiz graded",
+      "Timestamp": "2026-06-25 08:45:00"
+    },
+    {
+      "ID": "n4",
+      "Type": "Placement",
+      "Message": "Job fair tomorrow",
+      "Timestamp": "2026-06-24 12:00:00"
+    },
+    {
+      "ID": "n5",
+      "Type": "Event",
+      "Message": "Guest lecture",
+      "Timestamp": "2026-06-23 15:00:00"
+    },
+    {
+      "ID": "n6",
+      "Type": "Result",
+      "Message": "Project marks released",
+      "Timestamp": "2026-06-22 11:00:00"
+    },
+    {
+      "ID": "n7",
+      "Type": "Placement",
+      "Message": "On-campus interview",
+      "Timestamp": "2026-06-25 11:15:00"
+    },
+    {
+      "ID": "n8",
+      "Type": "Event",
+      "Message": "Hackathon registration",
+      "Timestamp": "2026-06-20 09:00:00"
+    }
+  ]
+}
